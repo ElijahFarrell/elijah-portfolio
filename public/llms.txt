@@ -4,6 +4,8 @@
 
 In the past I've written Python and C++ at Microsoft to wire a real-time call audio model into Teams, and built production AI apps for small businesses. I'm a full-stack engineer, about 3 years into shipping production software that real customers use.
 
+I'm passionate about making people's lives easier through software (especially AI) and solving complex problems efficiently with the big picture in mind. That's why I'm interested in applied AI and forward deployed engineering, preferably in AI.
+
 ## Pages
 
 - [Home](https://elijahvfg.com/): intro and links

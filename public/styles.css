@@ -280,6 +280,16 @@ h4 {
   margin-top: var(--space);
 }
 
+.intro ol {
+  max-width: var(--prose-width);
+  margin: var(--space-xs) 0 var(--space);
+  padding-left: 1.5rem;
+}
+
+.intro li::marker {
+  color: var(--faint);
+}
+
 .intro .dim {
   margin-top: var(--space-xs);
 }
