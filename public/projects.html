@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects – Elijah Farrell: AI Agents, RAG, and Apps</title>
-  <meta name="description" content="What I build outside of work: a multi-agent assistant, a RAG service, a demo AI training platform, a Fortnite rotation trainer, and more. Most of it is on GitHub.">
+  <meta name="description" content="What I build outside of work: an agent that gets your money back, a multi-agent assistant, a RAG service, a demo AI training platform, a Fortnite rotation trainer, and more. Most of it is on GitHub.">
   <meta name="author" content="Elijah Farrell">
   <link rel="canonical" href="https://elijahvfg.com/projects">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -75,6 +75,20 @@
           ]
         },
         "hasPart": [
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Recoup",
+            "description": "An agent that gets your money back. It writes to companies about wrong charges and follows up for weeks. By default, nothing is sent until you approve it.",
+            "author": {
+              "@id": "https://elijahvfg.com/#person"
+            },
+            "codeRepository": "https://github.com/ElijahFarrell/recoup",
+            "url": "https://recoup-virid.vercel.app",
+            "programmingLanguage": [
+              "Python",
+              "TypeScript"
+            ]
+          },
           {
             "@type": "SoftwareSourceCode",
             "name": "AI OS",
@@ -172,10 +186,15 @@
       <p>What I build outside of work. Most of it is on <a href="https://github.com/ElijahFarrell">GitHub</a>.</p>
     </div>
 
-    <main class="columns rows-2">
+    <main class="columns rows-3">
       <section class="column">
         <h2 class="label">Agents</h2>
         <ul class="items">
+            <li class="item">
+              <h3 class="item-title"><a href="https://recoup-virid.vercel.app"><span class="nobr">Recoup<svg class="out" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2.5 7.5 7.5 2.5M3.5 2.5h4v4"/></svg></span></a></h3>
+              <p>An agent that gets your money back. It writes to companies about wrong charges and follows up for weeks. By default, nothing is sent until you approve it.</p>
+              <p class="meta">2026 · Python, LangGraph, FastAPI, Next.js · <a href="https://github.com/ElijahFarrell/recoup"><span class="nobr">Code<svg class="out" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2.5 7.5 7.5 2.5M3.5 2.5h4v4"/></svg></span></a></p>
+            </li>
             <li class="item">
               <h3 class="item-title"><a href="https://github.com/ElijahFarrell/personal-agent">AI <span class="nobr">OS<svg class="out" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2.5 7.5 7.5 2.5M3.5 2.5h4v4"/></svg></span></a></h3>
               <p>My own multi-agent assistant. A router sends each request to the right agent, with memory, RAG over documents, and MCP tools.</p>

@@ -361,33 +361,41 @@ section > h2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-/* .rows-2: every column's items share the same rows, so the second item
+/* .rows-2 and .rows-3: every column's items share the same rows, so the second item
    in each column starts on the same line even when descriptions differ
-   in length. Each column spans one label row plus two item rows. */
+   in length. Each column spans one label row plus two (or three) item rows. */
 @media (min-width: 40.0625rem) {
   @supports (grid-template-rows: subgrid) {
-    .columns.rows-2 {
+    .columns:is(.rows-2, .rows-3) {
       row-gap: var(--space-lg);
     }
 
-    .columns.rows-2 > .column {
+    .columns:is(.rows-2, .rows-3) > .column {
       display: grid;
       grid-row: span 3;
       grid-template-rows: subgrid;
     }
 
-    .columns.rows-2 .label {
+    .columns:is(.rows-2, .rows-3) .label {
       margin-bottom: 0;
     }
 
-    .columns.rows-2 .items {
+    .columns:is(.rows-2, .rows-3) .items {
       display: grid;
       grid-row: span 2;
       grid-template-rows: subgrid;
     }
 
-    .columns.rows-2 .items > li + li {
+    .columns:is(.rows-2, .rows-3) .items > li + li {
       margin-top: 0;
+    }
+
+    .columns.rows-3 > .column {
+      grid-row: span 4;
+    }
+
+    .columns.rows-3 .items {
+      grid-row: span 3;
     }
   }
 }
