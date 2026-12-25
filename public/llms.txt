@@ -31,6 +31,7 @@ I'm passionate about making people's lives easier through software (especially A
 
 ## Projects
 
+- [Recoup](https://recoup-virid.vercel.app) (2026; Python, Deep Agents, LangGraph, FastAPI, Postgres, Next.js; [code](https://github.com/ElijahFarrell/recoup)): An agent that gets your money back. It writes to companies about wrong charges and follows up for weeks. By default, nothing is sent until you approve it. Workers can crash mid-run and another picks the case up where it stopped, and retries never send an email twice.
 - [AI OS](https://github.com/ElijahFarrell/personal-agent) (2026; TypeScript, Mastra, Next.js): My own multi-agent assistant. A router sends each request to the right agent, with memory, RAG over documents, and MCP tools.
 - [Shiloh Prospecting](https://github.com/ElijahFarrell/Prospecting) (2026; TypeScript, Next.js, Mastra, Convex): Finds Instagram creators in a niche, checks whether they're a fit for a partnership, and drafts the outreach.
 - [Rotation Lab](https://rotation-lab-pi.vercel.app) (2026; TypeScript, Next.js, Clerk, Convex; [code](https://github.com/ElijahFarrell/Simulation)): A rotation trainer for Fortnite IGLs. Each rep is one zone reveal: you make the call, and the sim grades it.
